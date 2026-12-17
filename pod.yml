@@ -111,10 +111,7 @@ spec:
         app: nginx
     spec:
       containers:
-        1 name: con 
+        - name: con 
           image: nginx:latest
           ports:
             - containerPort: 80
-        2 
-
-        3
